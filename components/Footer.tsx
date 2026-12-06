@@ -75,8 +75,6 @@ export default function Footer() {
         <div className="footer-bottom">
           <span>
             &copy; {year} PADLOCK TECHNOLOGIES LTD. All rights reserved.
-            <br />
-            Padlok is not a bank. Payments are handled by Moolre.
           </span>
           <div className="footer-socials">
             <a href={SOCIAL.twitter} target="_blank" rel="noopener noreferrer">

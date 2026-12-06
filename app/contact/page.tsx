@@ -58,7 +58,8 @@ export default function ContactPage() {
 
       <h2>Privacy requests</h2>
       <p>
-        To access, correct, export or delete your data, email{" "}
+        You can delete your account in the Padlok app. To access, correct or
+        export your data, email{" "}
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. See{" "}
         <Link href="/user-privacy-choices">Your Privacy Choices</Link> for
         details.

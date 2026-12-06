@@ -55,7 +55,8 @@ export default function UserPrivacyChoicesPage() {
 
       <h2>Delete your account &amp; data</h2>
       <p>
-        You can request account deletion by contacting{" "}
+        You can delete your account from within the Padlok app, in your
+        account settings. If you can&rsquo;t access the app, email{" "}
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Because
         Padlok handles escrow payments, some transaction and identity
         verification records must be retained for a period afterward to meet

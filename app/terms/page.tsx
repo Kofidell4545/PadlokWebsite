@@ -30,13 +30,17 @@ export default function TermsPage() {
         agree to these terms.
       </p>
 
-      <h2>Escrow Service</h2>
+      <h2 id="escrow">Escrow</h2>
       <p>
-        A buyer&rsquo;s funds are held in escrow until the item is delivered
-        and the buyer confirms receipt, after which funds are released to the
-        seller after confirmation and applicable security checks. Funds are not paid out to the seller before
-        confirmation, and the buyer cannot recall funds already released.
-        Padlok is not a bank. Payments are handled by Moolre.
+        A buyer&rsquo;s payment is held in escrow until the item is delivered
+        and the buyer confirms receipt. Funds are then released to the seller
+        after confirmation and applicable security checks. If the buyer
+        doesn&rsquo;t confirm or raise a dispute within 24 hours of delivery,
+        funds are released to the seller automatically, after applicable
+        security checks. If there is a problem with the item, the buyer
+        should raise a dispute in the app before then, and the funds stay
+        frozen while it is reviewed. Once funds are released, the buyer
+        cannot recall them.
       </p>
 
       <h2>Fees</h2>
