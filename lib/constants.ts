@@ -1,4 +1,4 @@
-export const SITE_URL = "https://padlokit.com";
+export const SITE_URL = "https://www.padlokit.com";
 export const SITE_NAME = "Padlok";
 
 export const TESTFLIGHT_URL = "https://testflight.apple.com/join/Qnse4qU7";
@@ -6,7 +6,7 @@ export const TESTFLIGHT_URL = "https://testflight.apple.com/join/Qnse4qU7";
 export const APK_URL =
   "https://expo.dev/artifacts/eas/6EyyaOcnf9Y5jHmDGHbRgQ5pxH-itzIb22EJ9TdMoVc.apk";
 
-export const CONTACT_EMAIL = "hello@padlokit.com";
+export const CONTACT_EMAIL = "info@padlokit.com";
 
 export const SOCIAL = {
   twitter: "https://twitter.com/padlokapp",

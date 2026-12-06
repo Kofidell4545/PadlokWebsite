@@ -1,22 +1,33 @@
 import type { Metadata } from "next";
+import { pageSocialMetadata } from "@/lib/metadata";
+
+const TITLE = "Terms & Conditions";
+const DESCRIPTION =
+  "The terms and conditions governing use of Padlok's escrow service, including fees, disputes, prohibited items, and account termination.";
+const PATH = "/terms";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions",
-  description:
-    "The terms and conditions governing use of Padlok's escrow service, including fees, disputes, prohibited items, and account termination.",
-  alternates: { canonical: "/terms" },
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: PATH },
+  ...pageSocialMetadata({ title: TITLE, description: DESCRIPTION, path: PATH }),
 };
 
 export default function TermsPage() {
   return (
     <article className="legal-page">
       <h1>Terms &amp; Conditions</h1>
-      <p className="updated">Effective: 1 September 2025</p>
+      <p className="updated">
+        Last updated: 6 December 2026
+        <br />
+        Effective: 1 September 2025
+      </p>
 
       <p>
         These Terms &amp; Conditions govern your use of Padlok, a
-        peer-to-peer escrow app for buying and selling in Ghana. By creating
-        an account or using Padlok, you agree to these terms.
+        peer-to-peer escrow app for buying and selling in Ghana, provided by
+        PADLOCK TECHNOLOGIES LTD. By creating an account or using Padlok, you
+        agree to these terms.
       </p>
 
       <h2>Escrow Service</h2>
@@ -25,6 +36,7 @@ export default function TermsPage() {
         and the buyer confirms receipt, after which funds are released to the
         seller after confirmation and applicable security checks. Funds are not paid out to the seller before
         confirmation, and the buyer cannot recall funds already released.
+        Padlok is not a bank. Payments are handled by Moolre.
       </p>
 
       <h2>Fees</h2>
@@ -67,7 +79,7 @@ export default function TermsPage() {
       <h2>Contact</h2>
       <p>
         Questions about these terms can be sent to{" "}
-        <a href="mailto:hello@padlokit.com">hello@padlokit.com</a>.
+        <a href="mailto:info@padlokit.com">info@padlokit.com</a>.
       </p>
     </article>
   );

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import DownloadButtons from "@/components/DownloadButtons";
 import Faq from "@/components/Faq";
 import { FAQ_ITEMS } from "@/lib/faq";
@@ -194,6 +195,20 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p
+            style={{
+              textAlign: "center",
+              marginTop: "2rem",
+              fontSize: "0.9rem",
+            }}
+          >
+            <Link
+              href="/how-escrow-works"
+              style={{ color: "var(--color-primary)", fontWeight: 600 }}
+            >
+              Read the full guide
+            </Link>
+          </p>
         </div>
       </section>
 
@@ -225,10 +240,9 @@ export default function Home() {
           <div className="security-wrap">
             <div>
               <span className="eyebrow">Security</span>
-              <h2>Your money and your identity, locked down</h2>
+              <h2>Built to protect your money and your identity</h2>
               <p style={{ marginTop: "1rem", marginBottom: "2rem" }}>
-                Padlok handles real money, so security isn&rsquo;t an
-                afterthought &mdash; it&rsquo;s layered into every screen.
+                Security is built into every screen.
               </p>
               <div className="security-list">
                 <div className="security-item">
