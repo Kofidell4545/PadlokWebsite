@@ -21,17 +21,17 @@ export default function TermsPage() {
 
       <h2>Escrow Service</h2>
       <p>
-        Padlok holds a buyer&rsquo;s funds in escrow until the item is
-        delivered and the buyer confirms receipt, at which point funds are
-        released to the seller. Funds are not paid out to the seller before
+        A buyer&rsquo;s funds are held in escrow until the item is delivered
+        and the buyer confirms receipt, after which funds are released to the
+        seller after confirmation and applicable security checks. Funds are not paid out to the seller before
         confirmation, and the buyer cannot recall funds already released.
       </p>
 
       <h2>Fees</h2>
       <p>
         A platform fee applies to escrow transactions. Deposit and
-        withdrawal fees vary by payment method (Moolre or MTN Mobile
-        Money) and are shown before you confirm any transaction.
+        withdrawal fees depend on the payment method and are shown before
+        you confirm any transaction.
       </p>
 
       <h2>Disputes</h2>

@@ -36,8 +36,8 @@ export default function PolicyAndPrivacyPage() {
       <p>
         Padlok is a peer-to-peer escrow app that lets people in Ghana buy and
         sell with confidence: a buyer&rsquo;s payment is held in escrow until
-        delivery is confirmed, and the seller is paid the moment the deal is
-        done. This Privacy Policy explains what information we collect to run
+        delivery is confirmed, and funds are released to the seller after
+        confirmation and applicable security checks. This Privacy Policy explains what information we collect to run
         that service, how we use and protect it, and who &mdash; if anyone
         &mdash; we share it with.
       </p>
@@ -153,7 +153,7 @@ export default function PolicyAndPrivacyPage() {
       <ul>
         <li>Operate escrow, wallet, and withdrawal functionality</li>
         <li>Verify your identity and prevent fraud</li>
-        <li>Process deposits and withdrawals through Moolre or MTN Mobile Money</li>
+        <li>Process deposits and withdrawals through Moolre</li>
         <li>Send account, security, and transaction notifications</li>
         <li>Investigate and resolve disputes between buyers and sellers</li>
         <li>Maintain security logs and detect suspicious activity</li>
@@ -171,7 +171,7 @@ export default function PolicyAndPrivacyPage() {
       </p>
       <ul>
         <li>
-          <strong>Payment processors</strong> (Moolre, MTN Mobile Money)
+          <strong>Payment processors</strong> (Moolre)
           receive only the data required to complete a specific deposit,
           withdrawal, or payment.
         </li>
