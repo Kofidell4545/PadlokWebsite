@@ -34,13 +34,10 @@ export default function TermsPage() {
       <p>
         A buyer&rsquo;s payment is held in escrow until the item is delivered
         and the buyer confirms receipt. Funds are then released to the seller
-        after confirmation and applicable security checks. If the buyer
-        doesn&rsquo;t confirm or raise a dispute within 24 hours of delivery,
-        funds are released to the seller automatically, after applicable
-        security checks. If there is a problem with the item, the buyer
-        should raise a dispute in the app before then, and the funds stay
-        frozen while it is reviewed. Once funds are released, the buyer
-        cannot recall them.
+        after confirmation and applicable security checks. If there is a
+        problem with the item, the buyer should raise a dispute in the app
+        before confirming receipt, and the funds stay frozen while it is
+        reviewed. Once funds are released, the buyer cannot recall them.
       </p>
 
       <h2>Fees</h2>
@@ -52,8 +49,8 @@ export default function TermsPage() {
 
       <h2>Disputes</h2>
       <p>
-        Either party may raise a dispute within the applicable dispute
-        window if an item is not delivered as described. Resolution
+        Either party may raise a dispute in the app before funds are
+        released if an item is not delivered as described. Resolution
         timelines depend on the buyer and seller&rsquo;s verification tier,
         and Padlok may request evidence from either party before releasing
         or refunding escrowed funds.
